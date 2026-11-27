@@ -1,0 +1,6 @@
+{
+  "name": "Vatucal RSA — EV Roadside Assistance & Field Service",
+  "description": "Mobile-first EV Rental Roadside Assistance (RSA) & Field-Service Management platform with strict Role-Based Access Control, Hierarchy Management, and Two-Way Ratings for Gurugram EV fleets.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
